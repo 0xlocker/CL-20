@@ -1,0 +1,17 @@
+{
+  "name": "cl20-conviction-locker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A minimal Uniswap V2 conviction locker that records an entry probe and unlocks on a live pool price target.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy-lock": "npm run compile && node scripts/deploy-and-lock.mjs",
+    "inspect": "node scripts/inspect-lock.mjs",
+    "verify-withdraw": "node scripts/verify-withdraw.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.4.0"
+  }
+}
